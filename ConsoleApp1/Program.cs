@@ -1,0 +1,9 @@
+﻿internal class Program
+{
+    private static void Main(string[] args)
+    {
+        Console.WriteLine("Hello, GitHub World!");
+
+        Console.Read();
+    }
+}
